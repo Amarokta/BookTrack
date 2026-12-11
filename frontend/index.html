@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BookTrack — личная библиотека</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/library"><span class="ribbon" aria-hidden="true"></span>BookTrack</a>
+    <nav id="nav" class="nav" aria-label="Разделы" hidden>
+      <a href="#/library" data-route="library">Моя библиотека</a>
+      <a href="#/recommend" data-route="recommend">Рекомендации</a>
+      <a href="#/stats" data-route="stats">Статистика</a>
+    </nav>
+    <div id="userbox" class="userbox" hidden>
+      <span id="username"></span>
+      <button id="logout" class="btn btn-ghost" type="button">Выйти</button>
+    </div>
+  </header>
+  <main id="app" class="container"></main>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
